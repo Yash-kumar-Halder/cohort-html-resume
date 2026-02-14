@@ -19,12 +19,12 @@ The resume includes the following sections:
 ## 🚀 Live Demo
 You can view the live website here:
 
-🔗 Live Link: https://your-username.github.io/repository-name/
+🔗 Live Link: https://yash-kumar-halder.github.io/cohort-html-resume
 
 ---
 
 ## 📂 GitHub Repository
-🔗 Repository Link: https://github.com/your-username/repository-name
+🔗 Repository Link: https://github.com/Yash-kumar-Halder/cohort-html-resume
 
 ---
 
@@ -32,8 +32,3 @@ You can view the live website here:
 - HTML5
 
 No CSS or JavaScript has been used in this project as per assignment instructions.
-
----
-
-## 📁 Project Structure
-
